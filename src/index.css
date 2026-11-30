@@ -1,0 +1,155 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #050a10;
+  --color-panel: #0b131d;
+  --color-line: #1b2937;
+  --color-steel: #7c93a7;
+  --color-mist: #a8bac8;
+  --color-mint: #5df2b8;
+  --color-crimson: #ff5d6f;
+  --color-sky: #58c8f5;
+  --color-amber: #f3c969;
+  --color-gold: #ffd166;
+  --color-orange: #ffb257;
+  --font-sans: 'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 620px at 12% -8%, rgba(255, 93, 111, 0.1), transparent 62%),
+    radial-gradient(900px 520px at 92% 0%, rgba(88, 200, 245, 0.075), transparent 60%),
+    radial-gradient(800px 600px at 55% 110%, rgba(93, 242, 184, 0.035), transparent 65%),
+    #050a10;
+  color: #dbe7f0;
+  font-family: var(--font-sans);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(160, 190, 210, 0.085) 0.6px, transparent 0.6px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65), transparent 75%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: rgba(93, 242, 184, 0.25);
+  color: #fff;
+}
+
+.panel {
+  background:
+    linear-gradient(180deg, rgba(13, 22, 33, 0.94) 0%, rgba(7, 13, 20, 0.97) 100%);
+  border: 1px solid rgba(124, 147, 167, 0.15);
+  border-radius: 14px;
+  box-shadow:
+    0 30px 70px -46px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(12px);
+}
+
+.physio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+}
+
+.physio-range:focus-visible {
+  box-shadow: 0 0 0 3px rgba(93, 242, 184, 0.2);
+}
+
+.physio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f4f9fc;
+  border: 2px solid var(--range-fill, #5df2b8);
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.06),
+    0 2px 6px rgba(0, 0, 0, 0.55);
+  transition: transform 120ms ease;
+}
+
+.physio-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.physio-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f4f9fc;
+  border: 2px solid var(--range-fill, #5df2b8);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+.physio-range::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: transparent;
+}
+
+@keyframes alarmPulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(255, 93, 111, 0.28),
+      0 0 36px -14px rgba(255, 93, 111, 0.45);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px rgba(255, 93, 111, 0.6),
+      0 0 52px -8px rgba(255, 93, 111, 0.6);
+  }
+}
+
+.alarm-border {
+  animation: alarmPulse 1.7s ease-in-out infinite;
+  border-color: rgba(255, 93, 111, 0.45) !important;
+}
+
+canvas {
+  display: block;
+}
+
+svg text {
+  user-select: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+input[type='range'] {
+  min-height: 18px;
+}
