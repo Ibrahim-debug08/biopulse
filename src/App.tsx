@@ -94,12 +94,12 @@ export default function App() {
       </header>
 
       <main className="mx-auto max-w-[1600px] px-4 py-4 lg:px-6 lg:py-5">
-        <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-12">
-          <div className="min-w-0 lg:col-span-12 lg:col-start-1 lg:row-start-1 xl:col-span-8">
+        <div className="grid grid-cols-1 items-start gap-4 min-[900px]:grid-cols-12">
+          <div className="min-w-0 min-[900px]:col-span-12 min-[900px]:col-start-1 min-[900px]:row-start-1 xl:col-span-8">
             <HeartPanel api={api} />
           </div>
 
-          <div className="min-w-0 space-y-4 lg:col-span-12 lg:col-start-1 lg:row-start-2 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0 xl:contents">
+          <div className="min-w-0 space-y-4 min-[900px]:col-span-12 min-[900px]:col-start-1 min-[900px]:row-start-2 min-[900px]:grid min-[900px]:grid-cols-2 min-[900px]:gap-4 min-[900px]:space-y-0 xl:contents">
             <div className="min-w-0 xl:col-span-4 xl:col-start-9 xl:row-start-1">
               <MonitorPanel api={api} masked={quizActive} />
             </div>
@@ -108,7 +108,7 @@ export default function App() {
             </div>
           </div>
 
-          <div className="min-w-0 lg:col-span-12 lg:col-start-1 lg:row-start-3 xl:col-span-8 xl:col-start-1 xl:row-start-2">
+          <div className="min-w-0 min-[900px]:col-span-12 min-[900px]:col-start-1 min-[900px]:row-start-3 xl:col-span-8 xl:col-start-1 xl:row-start-2">
             <QuizPanel key={sessionKey} api={api} onActiveChange={setQuizActive} />
           </div>
         </div>

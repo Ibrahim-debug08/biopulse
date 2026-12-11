@@ -182,7 +182,7 @@ export function QuizPanel({
       </div>
 
       {game.stage === 'idle' || !quizCase ? (
-        <div className="grid gap-4 px-4 py-4 lg:grid-cols-[1.2fr_1fr]">
+        <div className="grid gap-4 px-4 py-4 min-[900px]:grid-cols-[1.2fr_1fr]">
           <div>
             <h3 className="text-[15px] font-semibold text-slate-100">Diagnose the hidden rhythm.</h3>
             <p className="mt-1.5 max-w-xl text-[11px] leading-relaxed text-mist">
@@ -235,7 +235,7 @@ export function QuizPanel({
           </div>
         </div>
       ) : (
-        <div className="grid gap-0 lg:grid-cols-[1fr_1.1fr]">
+        <div className="grid gap-0 min-[900px]:grid-cols-[1fr_1.1fr]">
           <div className="border-b border-line/80 px-4 py-4 lg:border-b-0 lg:border-r">
             <div className="flex items-center gap-2">
               <span className="rounded border border-amber/30 bg-amber/10 px-2 py-0.5 font-mono text-[8px] uppercase tracking-widest text-amber">

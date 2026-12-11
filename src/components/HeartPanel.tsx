@@ -859,7 +859,7 @@ export function HeartPanel({ api }: { api: SimulationApi }) {
         </div>
       </div>
 
-      <div className="grid lg:grid-cols-[minmax(0,1fr)_300px]">
+      <div className="grid min-[900px]:grid-cols-[minmax(0,1fr)_300px]">
         <div className="relative flex min-h-[420px] items-center justify-center px-2 py-2">
           <HeartScene
             engine={api.engine}

@@ -4,6 +4,8 @@ Interactive cardiovascular and electrophysiology simulator. Live heart cross-sec
 system and blood flow, ICU monitor with synthesised ECG / arterial pressure / plethysmogram, autonomic
 and pharmacological controls, six rhythm pathways, and a scored clinical case challenge.
 
+Live demo: https://ibrahim-debug08.github.io/biopulse/
+
 ## Stack
 
 Vite · React · TypeScript · Tailwind CSS v4 · SVG + Canvas · Vitest
